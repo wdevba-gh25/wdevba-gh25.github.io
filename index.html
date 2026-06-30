@@ -5,62 +5,316 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Walter B. | Senior .NET Backend Engineer</title>
   <meta name="description" content="Portfolio landing page for Walter B., Senior .NET Backend Engineer focused on C#/.NET, REST APIs, Azure, SQL, messaging, production reliability, and data-ready backends.">
+
+  <style>
+    :root {
+      --bg: #0f172a;
+      --panel: #111827;
+      --panel-soft: #1f2937;
+      --text: #e5e7eb;
+      --muted: #9ca3af;
+      --accent: #38bdf8;
+      --accent-soft: rgba(56, 189, 248, 0.12);
+      --border: rgba(148, 163, 184, 0.22);
+      --max-width: 1040px;
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      margin: 0;
+      font-family: Arial, Helvetica, sans-serif;
+      background:
+        radial-gradient(circle at top left, rgba(56, 189, 248, 0.18), transparent 34rem),
+        linear-gradient(135deg, #020617 0%, var(--bg) 55%, #111827 100%);
+      color: var(--text);
+      line-height: 1.6;
+    }
+
+    a {
+      color: var(--accent);
+      text-decoration: none;
+    }
+
+    a:hover {
+      text-decoration: underline;
+    }
+
+    main {
+      width: min(100% - 32px, var(--max-width));
+      margin: 0 auto;
+      padding: 56px 0;
+    }
+
+    .hero {
+      padding: 48px;
+      border: 1px solid var(--border);
+      border-radius: 28px;
+      background: rgba(15, 23, 42, 0.78);
+      box-shadow: 0 24px 80px rgba(0, 0, 0, 0.34);
+    }
+
+    .eyebrow {
+      display: inline-flex;
+      gap: 8px;
+      align-items: center;
+      padding: 6px 12px;
+      margin-bottom: 20px;
+      border: 1px solid var(--border);
+      border-radius: 999px;
+      color: var(--accent);
+      background: var(--accent-soft);
+      font-size: 0.92rem;
+      font-weight: 700;
+      letter-spacing: 0.02em;
+    }
+
+    h1 {
+      margin: 0;
+      font-size: clamp(2.4rem, 6vw, 4.8rem);
+      line-height: 1;
+      letter-spacing: -0.06em;
+    }
+
+    h2 {
+      margin: 18px 0 0;
+      color: var(--muted);
+      font-size: clamp(1.25rem, 2.5vw, 1.8rem);
+      font-weight: 600;
+    }
+
+    .summary {
+      max-width: 900px;
+      margin-top: 28px;
+      font-size: 1.1rem;
+      color: #d1d5db;
+    }
+
+    .chips {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      margin-top: 28px;
+      padding: 0;
+      list-style: none;
+    }
+
+    .chips li {
+      padding: 8px 12px;
+      border: 1px solid var(--border);
+      border-radius: 999px;
+      background: rgba(31, 41, 55, 0.72);
+      color: #e5e7eb;
+      font-size: 0.95rem;
+    }
+
+    section {
+      margin-top: 28px;
+      padding: 30px;
+      border: 1px solid var(--border);
+      border-radius: 24px;
+      background: rgba(17, 24, 39, 0.72);
+    }
+
+    h3 {
+      margin: 0 0 18px;
+      font-size: 1.35rem;
+      letter-spacing: -0.02em;
+    }
+
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 18px;
+    }
+
+    .card {
+      padding: 22px;
+      border: 1px solid var(--border);
+      border-radius: 20px;
+      background: rgba(31, 41, 55, 0.62);
+    }
+
+    .card h4 {
+      margin: 0 0 10px;
+      font-size: 1.08rem;
+      color: #f9fafb;
+    }
+
+    .card p {
+      margin: 0;
+      color: #cbd5e1;
+    }
+
+    .focus-list {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 12px;
+      padding: 0;
+      margin: 0;
+      list-style: none;
+    }
+
+    .focus-list li {
+      padding: 14px 16px;
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      background: rgba(31, 41, 55, 0.55);
+      color: #dbeafe;
+    }
+
+    .links {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px;
+    }
+
+    .button {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      padding: 12px 16px;
+      border: 1px solid rgba(56, 189, 248, 0.45);
+      border-radius: 14px;
+      background: rgba(56, 189, 248, 0.12);
+      color: #e0f2fe;
+      font-weight: 700;
+    }
+
+    .button:hover {
+      background: rgba(56, 189, 248, 0.2);
+      text-decoration: none;
+    }
+
+    footer {
+      margin-top: 28px;
+      color: var(--muted);
+      text-align: center;
+      font-size: 0.92rem;
+    }
+
+    @media (max-width: 760px) {
+      main {
+        width: min(100% - 22px, var(--max-width));
+        padding: 28px 0;
+      }
+
+      .hero {
+        padding: 28px;
+      }
+
+      section {
+        padding: 22px;
+      }
+
+      .grid,
+      .focus-list {
+        grid-template-columns: 1fr;
+      }
+    }
+  </style>
 </head>
+
 <body>
   <main>
-    <h1>Walter Buenaventura</h1>
-    <h2>Senior .NET Backend Engineer</h2>
+    <header class="hero">
+      <div class="eyebrow">Remote LATAM · Senior IC · Backend/API</div>
 
-    <p>
-      Senior C# / .NET engineer with 8+ years of experience across backend and full-stack delivery,
-      focused on REST APIs, SQL-backed systems, Azure/cloud-adjacent delivery, messaging,
-      production reliability, modernization, and data-ready backend work.
-    </p>
+      <h1>Walter B.</h1>
+      <h2>Senior .NET Backend Engineer</h2>
 
-    <h3>Core Focus</h3>
-    <ul>
-      <li>C# / .NET / ASP.NET Core</li>
-      <li>REST APIs and backend integrations</li>
-      <li>SQL Server, performance, and data consistency</li>
-      <li>Azure DevOps, Docker, ACR/AKS-adjacent delivery</li>
-      <li>Messaging, reliability patterns, observability, and production support</li>
-      <li>Data-ready backends for reporting, analytics, BI, and platform consumers</li>
-    </ul>
+      <p class="summary">
+        Senior C# / .NET engineer with 8+ years of experience across backend and full-stack delivery,
+        focused on REST APIs, SQL-backed systems, Azure/cloud-adjacent delivery, messaging,
+        production reliability, modernization, and data-ready backend work.
+      </p>
 
-    <h3>Portfolio Projects</h3>
+      <ul class="chips">
+        <li>C# / .NET</li>
+        <li>ASP.NET Core</li>
+        <li>REST APIs</li>
+        <li>Azure</li>
+        <li>SQL Server</li>
+        <li>Messaging</li>
+        <li>Production Reliability</li>
+        <li>Data-Ready Backends</li>
+      </ul>
+    </header>
 
-    <h4>Prescription Authorization Backend MVP</h4>
-    <p>
-      Backend MVP using .NET Web APIs, JWT, PostgreSQL, RabbitMQ, MassTransit,
-      producer/consumer messaging, CQRS-style read/write separation, outbox/inbox processing,
-      correlation IDs, status tracking, health checks, Swagger/Postman evidence, and auditability-oriented persistence.
-    </p>
+    <section>
+      <h3>Core Focus</h3>
+      <ul class="focus-list">
+        <li>C# / .NET / ASP.NET Core backend development</li>
+        <li>REST APIs, integrations, and backend contracts</li>
+        <li>SQL Server, performance, and data consistency</li>
+        <li>Azure DevOps, Docker, ACR/AKS-adjacent delivery</li>
+        <li>Messaging, reliability patterns, observability, and production support</li>
+        <li>Data-ready backends for reporting, analytics, BI, and platform consumers</li>
+      </ul>
+    </section>
 
-    <h4>.NET Backend Modernization Demos</h4>
-    <p>
-      Modernization-focused backend demos using recent .NET versions, xUnit coverage,
-      API boundaries, idempotent processing, outbox-style event persistence, audit trails,
-      reconciliation-friendly records, and observability-oriented backend patterns.
-    </p>
+    <section>
+      <h3>Portfolio Projects</h3>
 
-    <h4>Azure Production-Readiness Work</h4>
-    <p>
-      Azure-adjacent delivery work involving Azure DevOps, Docker, containerized deployment,
-      Azure Container Registry, AKS application-side support, Azure Monitor, Application Insights,
-      KQL request analysis, deployment troubleshooting, and cost-control review.
-    </p>
+      <div class="grid">
+        <article class="card">
+          <h4>Prescription Authorization Backend MVP</h4>
+          <p>
+            Backend MVP using .NET Web APIs, JWT, PostgreSQL, RabbitMQ, MassTransit,
+            producer/consumer messaging, CQRS-style read/write separation, outbox/inbox processing,
+            correlation IDs, status tracking, health checks, Swagger/Postman evidence, and auditability-oriented persistence.
+          </p>
+        </article>
 
-    <h3>Links</h3>
-    <ul>
-      <li><a href="https://github.com/wdevba-gh25">GitHub</a></li>
-    </ul>
+        <article class="card">
+          <h4>.NET Backend Modernization Demos</h4>
+          <p>
+            Modernization-focused backend demos using recent .NET versions, xUnit coverage,
+            API boundaries, idempotent processing, outbox-style event persistence, audit trails,
+            reconciliation-friendly records, and observability-oriented backend patterns.
+          </p>
+        </article>
 
-    <h3>Target Roles</h3>
-    <p>
-      Senior .NET Backend Engineer, Senior C# Engineer, Senior Full-Stack Engineer with backend ownership,
-      Backend/API Engineer, Application Support / L3 Production Support, and platform-adjacent roles involving
-      .NET, Azure, SQL, integrations, messaging, reliability, modernization, migration, stabilization, and data-ready backends.
-    </p>
+        <article class="card">
+          <h4>Azure Production-Readiness Work</h4>
+          <p>
+            Azure-adjacent delivery work involving Azure DevOps, Docker, containerized deployment,
+            Azure Container Registry, AKS application-side support, Azure Monitor, Application Insights,
+            KQL request analysis, deployment troubleshooting, and cost-control review.
+          </p>
+        </article>
+
+        <article class="card">
+          <h4>Backend Data Readiness</h4>
+          <p>
+            Stable data contracts, audit trails, reconciliation-friendly records, operational data quality,
+            analytics-ready summaries, and APIs/events consumable by reporting, BI, data analytics, or platform teams.
+          </p>
+        </article>
+      </div>
+    </section>
+
+    <section>
+      <h3>Target Roles</h3>
+      <p>
+        Senior .NET Backend Engineer, Senior C# Engineer, Senior Full-Stack Engineer with backend ownership,
+        Backend/API Engineer, Application Support / L3 Production Support, and platform-adjacent roles involving
+        .NET, Azure, SQL, integrations, messaging, reliability, modernization, migration, stabilization, and data-ready backends.
+      </p>
+    </section>
+
+    <section>
+      <h3>Links</h3>
+      <div class="links">
+        <a class="button" href="https://github.com/wdevba-gh25" target="_blank" rel="noopener noreferrer">GitHub Profile</a>
+      </div>
+    </section>
+
+    <footer>
+      Walter B. · Senior .NET Backend Engineer · Remote LATAM
+    </footer>
   </main>
 </body>
 </html>
